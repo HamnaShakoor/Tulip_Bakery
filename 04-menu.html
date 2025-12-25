@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | The Tulip Bakery</title>
+    <link rel="stylesheet" href="07-style.css">
+</head>
+<body class="menu-body">
+<!--navigation bar-->
+    <header>
+        <nav class="navbar container">
+            <div class="logo">🌷 TulipBakery</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="01-index.html">Home</a></li>
+                <li><a href="02-about.html">About</a></li>
+                 <li><a href="04-menu.html" class="active">Menu</a></li>
+                <li><a href="03-contact.html">Contact</a></li>
+                
+            </ul>
+            <!--toogle key to move from one page to other-->
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>    </header>
+         <section class="banner">
+        <h2>Our Menu</h2>
+    </section>
+    <!--linking to cart page-->
+       <a href="06-cart.html" class="cart-btn"><button onclick="opencart()"class="cart-btn"><p class="cart-info">🛒 Items in cart: <span id="cart-count">0</span></p></button></a> 
+       <!--bakery items/products -->
+       <section id="featured" class="section container">
+        <div class="product-grid">
+            <div class="card">
+                <img src="WhatsApp Image 2025-12-23 at 1.07.52 PM.jpeg" alt="Cake">
+                <div class="card-info">
+                    <h3>Pinterest Cake</h3>
+                    <p><button class="btn" onclick="addToCart()" >Add to Cart</button></p>
+                    <span class="price">Rs.4500</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="WhatsApp Image 2025-12-21 at 4.00.09 PM.jpeg" alt="Cake">
+                <div class="card-info">
+                    <h3>Red Velvet</h3>
+                    <p><button class="btn" onclick="addToCart()">Add to Cart</button></p>
+                    <span class="price">Rs.3000</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="brownie.jpeg" alt="Cake">
+                <div class="card-info">
+                    <h3>Fudge Brownie</h3>
+                    <p><button  class="btn" onclick="addToCart()">Add to Cart</button></p>
+                    <span class="price">Rs.350</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="cupcake.jpeg" alt="cupcake">
+                <div class="card-info">
+                    <h3>Chocolate cupcake</h3>
+                    <p><button class="btn"  onclick="addToCart()">Add to Cart</button></p>
+                    <span class="price">Rs.300</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="floralcupcaje.jpeg" alt="cupcake">
+                <div class="card-info">
+                    <h3>Floral cupcake</h3>
+                    <p><button class="btn"  onclick="addToCart()" >Add to Cart</button></p>
+                    <span class="price">Rs.350</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="customized cake.jpeg" alt="cake">
+                <div class="card-info">
+                    <h3>Customized Cakes</h3>
+                    <p><button class="btn"  onclick="addToCart()">Add to Cart</button></p>
+                    <span class="price">Rs.3500</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="WhatsApp Image 2025-12-23 at 11.04.24 AM.jpeg" alt="cake">
+                <div class="card-info">
+                    <h3>Chicken Pita Bites</h3>
+                    <p><button class="btn"  onclick="addToCart()">Add to Cart</button></p>
+                    <span class="price">Rs.500</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="WhatsApp Image 2025-12-23 at 11.26.30 AM.jpeg" alt="cake">
+                <div class="card-info">
+                    <h3>Chicken Bread</h3>
+                    <p><button class="btn"  onclick="addToCart()">Add to Cart</button></p>
+                    <span class="price">Rs.450</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="Icecream11-jumbo.jpg" alt="cake">
+                <div class="card-info">
+                    <h3>Chocolate Sundae</h3>
+                    <p><button class="btn"  onclick="addToCart()">Add to Cart</button></p>
+                    <span class="price">Rs.350</span>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+<!--footer of the page-->
+    <footer class="footer">
+        <p>&copy; 2022 The Tulip Bakery. All Rights Reserved 🌷</p>
+    </footer>  
+    <script src="08-script.js"></script>
+</body>
+</html>

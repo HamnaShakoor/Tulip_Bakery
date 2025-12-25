@@ -1,0 +1,87 @@
+ /*basic styling of all website*/
+ * { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Comic Sans, cursive; background:white;  color: #352f44;; line-height: 1.6; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.section { padding: 80px 0; }
+h1, h2, h3 { font-family: Comic Sans, cursive; }
+
+/*styling of header and navigation bar*/
+header { background: white; padding: 15px 0; position: sticky; top: 0; z-index: 1000; }
+.navbar { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 1.8rem; font-weight: 700; color:rgb(70, 40, 96); }
+.nav-links { display: flex; list-style: none; }
+.nav-links a { text-decoration: none; color: #6d597a;; margin-left: 30px; font-weight: 600; transition: 0.3s; }
+.nav-links a:hover, .nav-links a.active { color: #b56576; border-bottom: 2px solid #b56576; }
+.menu-toggle { display: none; flex-direction: column; cursor: pointer; }
+
+/*banner styling for each page*/
+.banner { background: rgb(220, 175, 239); padding: 60px 0; text-align: center; font-size: 30px; }
+
+
+/*styling of home page*/
+.hero-content h1 { opacity: 0; animation: fadeInUp 1s ease forwards 0.3s; }
+.hero-content p {opacity: 0; animation: fadeInUp 1s ease forwards 1s; }
+.hero-content .button {opacity: 0; animation: fadeInUp 1s ease forwards 0.3s; }
+@keyframes fadeInUp {from { opacity: 0; transform: translateY(20px);}to {opacity: 1;transform: translateY(0);}}
+.hero { position: relative; height: 80vh; overflow: hidden; display: flex; align-items: center; justify-content: center; color: white; }
+.hero-bg{ position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-image:url(tulips.jpeg); background-repeat: no-repeat;  background-size: cover; background-position: center;}
+.hero-content {  text-align: center; }
+.hero-content h1 { font-size: 4rem; margin: 100px; color: rgb(109, 71, 108); align-content: center; }
+
+/*explore button styling*/
+.button  { display: inline-block; padding: 12px 35px; background:  #6d597a; color: white; text-decoration: none; border-radius: 50px;  border: none; cursor: pointer; font-weight: 600; }
+.button:hover  { background: #b56576; transform: translateY(-3px); }
+
+
+/*menu page styling*/
+.product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
+.card { background-color:rgb(230, 217, 237) ; border-radius: 50px; border:solid 3px;  border-color: rgb(202, 173, 243); border-width: 80%; overflow: hidden;  transition: 0.3s; }
+.card img { width: 100%; height: 300px;  object-fit: contain; }
+.card-info { padding: 20px; text-align: center; }
+.price { color: #b56576; font-weight: 700; font-size: 1.2rem; display: block; margin-top: 8px; }
+.card:hover { transform: scale(1.03); }
+.btn {   font-family:Comic Sans, cursive; transform:translateY(-3px); text-decoration: none;  display: inline-block; padding: 10px 30px; background:  #6d597a;; color: white;  border-radius: 50px;  border: none; cursor: pointer; font-weight: 300;  }
+.btn:hover{background: #b56576; transform: translateY(-3px);font-family:Comic Sans, cursive;  }
+.cart-info {text-align: center; font-weight: bold; font-size: 20px; margin-bottom: 30px; color: #632663;}
+.cart-btn:hover{background: none; transform: translateY(-3px);font-family:Comic Sans, cursive; }
+.cart-btn{font-family:Comic Sans, cursive; transform:translateY(-3px); text-decoration: none;  display: inline-block; padding: 10px 30px; background: none; text-align: center;  border: none; cursor: pointer; font-weight: 200; margin-left: 33pc;}
+.menu-body{background-image:url(tulips.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;}
+
+/*cart page styling*/
+.cart-body{background-image:url(tulips.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;}
+.place{font-family:Comic Sans, cursive; transform:translateY(-3px); text-decoration: none;  display: inline-block; padding: 10px 30px; background: #6d597a;; color: white;  border-radius: 50px;  border: none; cursor: pointer; font-weight: 300; margin-left: 30px; margin-bottom: 50px;}
+.cart-form{width: 80%; background-color:rgb(230, 217, 237); padding: 15px; margin-bottom: 15px; border: 3px solid rgb(202, 173, 243); border-radius: 10px; font-family:Comic Sans, cursive ; margin-right: 30px; margin-left: 30px;}
+ 
+
+/*about page styling*/
+.ah3{text-align: center;}
+.apara{margin-left: 30px; margin-right: 30px; text-align: justify;}
+.about-text { flex: 1; min-width: 300px; font-weight: 400; background-color: rgb(230, 217, 237); border:3px solid  rgb(202, 173, 243); border-radius: 10px;}
+.about-body{background-image:url(tulips.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;}
+ 
+
+/*contact page styling*/
+.contact-body{background-image:url(tulips.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;}
+.visit{background-color:rgb(230, 217, 237) ; border-radius: 10px; border:solid 3px;  border-color: rgb(202, 173, 243); border-width: 80%;}
+.visit-text{margin-left: 30px; margin-top: 10px; margin-bottom: 10px;}
+.contact-form input, .contact-form textarea { width: 100%; background-color:rgb(230, 217, 237); padding: 15px; margin-bottom: 15px; border: 3px solid rgb(202, 173, 243); border-radius: 10px; font-family:Comic Sans, cursive ; }
+ 
+
+/*stylinf  of explore page*/
+.explore-flex { display: flex; align-items: center; gap: 40px; flex-wrap: wrap; margin-left: 30px; margin-right: 30px; }
+.explore-text{flex: 1; min-width: 300px;  text-align: left; color: #4a2364; font-weight: 200; background-color:rgb(230, 217, 237) ; border-radius: 10px; border:solid 3px;  border-color: rgb(202, 173, 243); border-width: 100%; }
+.Items{ float: left;margin-left: 30px; margin-top: 10px; margin-bottom: 10px;}
+.Items2{ float: right; margin-right: 30px; margin-top: 10px; margin-bottom: 10px;}
+.Items3{float:inline-end; margin-right: 15pc; margin-top: 10px; }
+.explore-body{background-image:url(tulips.jpeg); background-repeat: no-repeat; background-size: cover; background-position: center;}
+
+
+/*foter styling*/
+.footer { background:#352f44; color: white; text-align: center; padding: 40px 0; margin-top: 50px; }
+
+
+
+
+
+
+

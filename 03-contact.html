@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | The Tulip Bakery</title>
+    <link rel="stylesheet" href="07-style.css">
+</head>
+<body class="contact-body">
+    <header><!--navigation bar-->
+        <nav class="navbar container">
+            <div class="logo">🌷 TulipBakery</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="01-index.html">Home</a></li>
+                <li><a href="02-about.html">About</a></li>
+                <li><a href="04-menu.html">Menu</a></li>
+                <li><a href="03-contact.html" class="active">Contact</a></li>
+            </ul>
+            <!--toogle key to move from one page to other-->
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>    
+    </header>
+        <section class="banner">
+        <h2>Contact</h2>
+        </section>
+</body>
+<!--information of bakery-->
+    <section class="section container">
+        <div class="visit">
+                <div class="visit-text"><h2>Visit Us</h2>
+                <p>📍 DHA Phase 06</p>
+                <p>📞 +92 333-00000000</p>
+                <p>⏰ Fri-Sun : 7:00 AM - 6:00 PM</p>
+                </div>
+        </div>
+        <!--form for an inquiry-->
+        <div class="contact-form">
+                <h3>Send an Inquiry</h3>
+            <form id="bakeryForm">
+                    <input type="text"  placeholder="Your Name" required>
+                    <input type="email"  placeholder="Your Email" required>
+                    <textarea  placeholder="How can we make your day sweet?" rows="5" required></textarea>
+                    <button type="submit" class="btn" onclick="sentmessage()">Send Message</button>
+            </form>
+        </div>
+    </section>
+    <!--footer of the page-->
+    <footer class="footer">
+        <p>&copy; 2022 The Tulip Bakery. All Rights Reserved 🌷</p>
+    </footer>  
+    <script src="08-script.js"></script>
+</body>
+</html>

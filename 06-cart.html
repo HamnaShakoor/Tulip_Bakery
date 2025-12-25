@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart | The Tulip Bakery</title>
+    <link rel="stylesheet" href="07-style.css">
+</head>
+<body class="cart-body">
+    <header>
+        <!--navigation bar-->
+        <nav class="navbar container">
+            <div class="logo">🌷 TulipBakery</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="01-index.html">Home</a></li>
+                <li><a href="02-about.html">About</a></li>
+                 <li><a href="04-menu.html">Menu</a></li>
+                <li><a href="03-contact.html">Contact</a></li>
+            </ul>
+            <!--toggle key to move from one page to other-->
+            <div class="menu-toggle" id="mobile-menu">
+                <span>h</span><span></span><span></span>
+            </div>
+        </nav>
+    </header>
+    <section class="banner">
+        <h2>Place Your Order</h2>
+    </section>
+    <br>
+    <!--customer from for details-->
+    <h3>Customer Details</h3>
+    <input type="text" id="name" placeholder="Your Name" class="cart-form"><br>
+    <input type="text" id="contact" placeholder="Contact Number"  class="cart-form"><br>
+    <textarea id="address" placeholder="Delivery Address"  class="cart-form"></textarea><br>
+    <button class="place" onclick="placeOrder()">Place Order</button>
+    <!--footer of the page-->
+<footer class="footer">
+    <p>&copy; 2022 The Tulip Bakery. All Rights Reserved 🌷</p>
+</footer>
+<script src="08-script.js"></script>
+</body>
+</html>
